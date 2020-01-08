@@ -27,10 +27,10 @@ Welcome to the videospeed wiki!
 # Removing the Unpacked Extension
 1. Go to the Extensions list via [chrome://extensions](chrome://extensions) or Windows > Chrome
 [[images/Go to Extensions.png]]
-2. Identify the Unpacked Extension that was previously installed (click the "Details" button" and scroll down and under **Source** it should mention `Unpacked Extension` and indicate the location of the directory
+2. Identify the Unpacked Extension that was previously installed (click the "Details" button" and scroll down and under **Source** it should mention `Unpacked Extension` and indicate the location of the directory)
 [[images/Unpacked Extension source.png]]
 3. Click the "Remove" button (from Extension listing) or "Remove Extension" (from Extension details page)
-[[images/Click Remove extension.png]]
 [[images/Click Remove.png]]
+[[images/Click Remove extension.png]]
 4. (Optional) Re-enable the previously disabled extension that was downloaded from the Chrome Web Store (can be identified by clicking "Details" and under **Source** it says `Chrome Web Store`)
 [[images/Enable Web Store Extension.png]]
