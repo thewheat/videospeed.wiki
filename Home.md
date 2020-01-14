@@ -1,5 +1,12 @@
 Welcome to the videospeed wiki!
 
+# Updating to the latest version
+- If you have installed [the version from the Chrome Web Store](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk) this should automatically get updated
+- But you can also manually trigger a update by going to the Extensions list via [chrome://extensions](chrome://extensions) or Windows > Chrome
+[[images/Go to Extensions.png]]
+- And clicking the "Update" button
+[[images/Click Update button.png]]
+
 # Loading the latest version of the extension / Loading an Unpacked Extension
 - Currently when a code change is made, a new version of the extension is not automatically updated in the Chrome web store (currently it requires a manual process to upload a new version)
 - This means that bug fixes can be fixed in the latest code base but no new version is uploaded into the Chrome web store
